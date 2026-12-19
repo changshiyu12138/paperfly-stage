@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "PaperFly 探针 — HarmonyOS 7 能力实测"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "PaperFly Probe — P1–P5 capability probe"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "纸飞探针"
+    },
+    {
+      "name": "perm_kb_reason",
+      "value": "P3 探针：测试长时任务是否能申请（后台 5 分钟）"
+    },
+    {
+      "name": "perm_cs_reason",
+      "value": "P2 探针：测试 screenshot.capture 是否可授权"
+    }
+  ]
+}

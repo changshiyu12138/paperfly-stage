@@ -10,9 +10,9 @@
 | 本地副本 | ✅ 完成 | 分支 `harmony-os` @ 118e42c（基于 upstream `fb513ae`） |
 | 能力审计 | ✅ 完成 | [capability-audit.md](capability-audit.md) — **1:1 移植 No-Go；PaperFly Lite 可行** |
 | 安全/许可 | ✅ 完成 | [security-review.md](security-review.md) — 私有研究 OK，对外发布 NO-GO |
-| 环境 runbook | 📝 待执行 | [env-runbook.md](env-runbook.md) — 需你的华为账号下载 DevEco Studio |
-| 探针 App | ⏳ 待环境 | `harmony/probe` |
-| v0.1 | ⏳ 待环境 | [product-brief.md](product-brief.md) |
+| 环境 | 🟡 部分完成 | DevEco Studio 26.0.1 已装 `D:\Program Files\Huawei\DevEco Studio`；hdc 已识别设备 `<device-serial>`（DMG-W00 / API 26 / 7.0.0.111）；**待签名**（未签名 .hap 装不上）→ [env-runbook.md](env-runbook.md) |
+| 探针 App | ✅ 已写 · 已构建（未上机运行） | `harmony/probe` → `entry-default-unsigned.hap`；结果表 PENDING → [probe-report.md](probe-report.md) |
+| v0.1 | ✅ 已写 · 已构建（未上机运行） | `harmony/app` → `entry-default-unsigned.hap` 256,438B → [app/README.md](../harmony/app/README.md) · [product-brief.md](product-brief.md) |
 
 ## 结论一句话
 

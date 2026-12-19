@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "PaperFly Lite 应用组合工作台"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "PaperFly Lite — 应用组合 · 一键拉起"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "纸飞工作台"
+    }
+  ]
+}

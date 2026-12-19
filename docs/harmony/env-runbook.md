@@ -3,12 +3,16 @@
 - 日期：2026-12-20 · Author: operations-lead（Chief of Staff 只读分析）
 - 目标：DevEco Studio 26.0.1 + hdc + MatePad 11.5S（HarmonyOS 7.0 / API 26）真机调试通路
 
-## 0. 本机现状（2026-12-20 检查）
+## 0. 本机现状（2026-12-20 01:40 更新：DevEco 已装好）
 
-- `D:\Program Files\Huawei` 是空目录（旧 DevEco Studio 已不在）；`hdc` / `ohpm` / `hvigorw` 不在 PATH。
-- 残留：`C:\Users\csy\.hvigor\daemon\log\5.15.2\`、`C:\Users\csy\.ohpm\.ohpmrc`、`C:\Users\csy\.harmony\hdckey{,.pub}`。
-- 无华为设备连接（PnP 无、`adb devices` 空）；无 E: 盘；C: 58.5GB 空闲，D: 180GB 空闲。
-- 下载 DevEco Studio / 命令行工具 / 自动签名都需要 **你本人的华为账号**登录。
+- ✅ **DevEco Studio 26.0.1 已安装**：`D:\Program Files\Huawei\DevEco Studio`（build `DS-261.23567.138.36.2601450`）
+  - SDK：`sdk\default\sdk-pkg.json` → HarmonyOS 26.0.1 / apiVersion 26 / 26.0.1.130
+  - hdc：`sdk\default\openharmony\toolchains\hdc.exe` → `Ver: 3.2.0f`
+  - hvigor：`tools\hvigor\bin\hvigorw.bat`；ohpm：`tools\ohpm`
+  - 安装包下载目录：`C:\Users\csy\Downloads\devecostudio-windows-26.0.1.450`
+- 还没加 PATH（用全路径调用即可）；旧残留：`C:\Users\csy\.hvigor\daemon\log\5.15.2\`、`.ohpm\.ohpmrc`、`.harmony\hdckey{,.pub}`。
+- ⏳ 平板还没连接（等用户开开发者选项→USB 调试→允许）
+- 签名：未做（等设备连接后 DevEco 自动签名 Sign In）
 
 ## 1. 下载并安装 DevEco Studio（你去点）
 
